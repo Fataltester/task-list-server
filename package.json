@@ -1,0 +1,19 @@
+{
+  "name": "task-list-server",
+  "version": "1.0.0",
+  "description": "proyecto integrador express ada nexus",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Fataltester/task-list-server.git"
+  },
+  "author": "Fataltester",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Fataltester/task-list-server/issues"
+  },
+  "homepage": "https://github.com/Fataltester/task-list-server#readme"
+}
